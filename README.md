@@ -58,3 +58,6 @@ The key is safe to expose in the browser: it can only send mail to your address.
 ## Editing content
 
 All text comes from `lib/site.ts`. Photos live in `assets/` (used by the page) and `public/images/` (used for search and social previews).
+
+# Portfolio 2026
+My new developer portfolio built with Next.js.
